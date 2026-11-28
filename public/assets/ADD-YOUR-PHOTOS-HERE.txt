@@ -1,0 +1,1 @@
+Add your own photos and wedding-music.mp3 in this folder. See README.md and src/data/wedding.js for expected filenames.
