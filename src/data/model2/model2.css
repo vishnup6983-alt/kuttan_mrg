@@ -1,8 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=DM+Sans:wght@300;400;500;600&display=swap');
 html,body,#root{width:100%;max-width:none;margin:0;padding:0;text-align:initial}
 body{display:block;min-width:0;min-height:100vh;place-items:initial}
 #root{display:block}
 main{display:block;overflow-x:clip}
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=DM+Sans:wght@300;400;500;600&display=swap');
 :root{font-family:'DM Sans',sans-serif;color:#2a4a63;background:#eaf6fd;font-synthesis:none;text-rendering:optimizeLegibility;scroll-behavior:smooth;--gold:#b98a2e;--gold-l:#ecd07e;--muted:#5f7f96;--sky:#e6f4fc;--sky2:#cfeaf9;--card:#ffffffb8;--ink:#2a4a63;--shine:linear-gradient(110deg,#a8761c 20%,#f8e08e 40%,#c9962f 55%,#f8e08e 70%,#a8761c 90%)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video{max-width:100%}.venue-card,.person-card,.hero-copy{overflow-wrap:anywhere}body{margin:0;overflow-x:hidden;background:linear-gradient(180deg,#eaf6fd,#f8fcff 40%,#e3f2fb)}button,a{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500}
